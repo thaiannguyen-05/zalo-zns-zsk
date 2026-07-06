@@ -1,6 +1,6 @@
 {
   "name": "@thaiandev/zalo-zns-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zalo ZBS Template Message SDK for TypeScript/JavaScript",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -18,6 +18,10 @@
   ],
   "engines": {
     "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thaiandev/zalo-zns-sdk.git"
   },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
